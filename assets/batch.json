@@ -1,0 +1,18 @@
+{
+  "run": {"id": "example", "scope": "虛構匯入兩個職位", "status": "complete", "pages": 1, "ids": ["101", "102"], "pending": []},
+  "jobs": [
+    {
+      "source": "demo", "id": "101", "title": "課程營運協調員", "company": "範例學苑", "location": "示例市",
+      "url": "https://example.org/jobs/101", "posted": "2026-01-10",
+      "jd": "職責：規劃課程排期並協調講師。要求：一年以上排期或項目協調經驗。",
+      "jd_complete": true, "requirements_verified": true, "decision": "recommended",
+      "priority": 1, "tags": "培訓、項目協調", "reason": "符合培訓方向，具排期經驗。"
+    },
+    {
+      "source": "demo", "id": "102", "title": "倉務助理", "company": "示例物流", "location": "示例市",
+      "url": "https://example.org/jobs/102", "jd": "職責：盤點庫存。要求：能使用試算表。",
+      "jd_complete": true, "requirements_verified": true, "decision": "excluded",
+      "reason": "此輪只找課程營運。"
+    }
+  ]
+}
